@@ -134,7 +134,7 @@ function setResume() {
         </h2>
         
         <p>
-            September 2022 - December 2026 (Estimated) <br />
+            September 2022 - December 2026 <br />
             Major: Computer Science <br/>
             Minor: Statistics
         </p>
@@ -177,7 +177,7 @@ function setResume() {
         </h2>
         
         <p>
-            November 2022 - Present <br />
+            November 2022 - January 2026 <br />
             Organizing large groups of people to ensure efficient and effective service.
         </p>
 
@@ -205,7 +205,7 @@ function setResume() {
         </h2>
         
         <p>
-            Working with distributed systems, database querying, front end web design
+            Computer networks, database querying, ASP.NET Core, React Native, HCI
         </p>
 
         <h2>
