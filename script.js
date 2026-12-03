@@ -3,6 +3,23 @@ function setHome() {
     highlightButton("home")
     document.getElementById("contentHeader").innerHTML =`<h1>Who I am</h1>`
     document.getElementById("contentBody").innerHTML = `
+
+    <div class = "aboutSection">
+        <div class = "aboutText">
+            <p>
+                In 2026 I participated in the DevHacks hackathon at the U of M. My partner and I built a computer vision room capacity tracker.
+            </p>
+        </div>
+    
+        <div class = "aboutImg">
+            <img src = "src/imgs/DevHacks2026.jpg">
+            <div class ="overlay">
+                <p>DevHacks 2026</p>
+            </div>
+        </div>
+    </div>
+
+
     <div class = "aboutSection">
         <div class = "aboutText">
             <p>
